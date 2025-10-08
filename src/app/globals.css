@@ -6,44 +6,44 @@
   :root {
     --background: 345 100% 98%;
     --foreground: 224 71.4% 4.1%;
-    --card: 0 0% 100% / 0.15; /* Glass effect */
+    --card: 0 0% 100% / 0.1; /* More transparent */
     --card-foreground: 224 71.4% 4.1%;
-    --popover: 0 0% 100% / 0.8; /* Glass effect */
+    --popover: 0 0% 100% / 0.75; /* More transparent popover */
     --popover-foreground: 224 71.4% 4.1%;
     --primary: 340 85% 70%;
     --primary-foreground: 210 20% 98%;
-    --secondary: 340 15% 90% / 0.2; /* Glass effect */
+    --secondary: 340 15% 90% / 0.1; /* More transparent */
     --secondary-foreground: 224 71.4% 4.1%;
-    --muted: 340 9% 95% / 0.2; /* Glass effect */
+    --muted: 340 9% 95% / 0.1; /* More transparent */
     --muted-foreground: 225.5 8.9% 43.1%;
     --accent: 260 100% 75%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 340 20% 88% / 0.2; /* Glass effect */
-    --input: 340 15% 92% / 0.3; /* Glass effect */
+    --border: 340 20% 88% / 0.15; /* More transparent border */
+    --input: 340 15% 92% / 0.2; /* More transparent input */
     --ring: 340 85% 70%;
     --radius: 0.75rem;
   }
   .dark {
     --background: 224 71.4% 4.1%;
     --foreground: 210 20% 98%;
-    --card: 224 71.4% 4.1% / 0.15; /* Glass effect */
+    --card: 224 71.4% 4.1% / 0.1; /* More transparent */
     --card-foreground: 210 20% 98%;
-    --popover: 224 71.4% 4.1% / 0.8; /* Glass effect */
+    --popover: 224 71.4% 4.1% / 0.75; /* More transparent popover */
     --popover-foreground: 210 20% 98%;
     --primary: 340 85% 70%;
     --primary-foreground: 210 20% 98%;
-    --secondary: 215 27.9% 16.9% / 0.2; /* Glass effect */
+    --secondary: 215 27.9% 16.9% / 0.1; /* More transparent */
     --secondary-foreground: 210 20% 98%;
-    --muted: 215 27.9% 16.9% / 0.2; /* Glass effect */
+    --muted: 215 27.9% 16.9% / 0.1; /* More transparent */
     --muted-foreground: 217.9 10.6% 64.9%;
     --accent: 260 100% 75%;
     --accent-foreground: 0 0% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 215 27.9% 16.9% / 0.2; /* Glass effect */
-    --input: 215 27.9% 16.9% / 0.3; /* Glass effect */
+    --border: 215 27.9% 16.9% / 0.15; /* More transparent border */
+    --input: 215 27.9% 16.9% / 0.2; /* More transparent input */
     --ring: 340 85% 70%;
   }
 }
@@ -78,6 +78,14 @@
   }
   .animate-slide-in-right {
     animation: slideInRight 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  .glass-effect {
+    @apply bg-card/50 backdrop-blur-lg border border-white/20 shadow-lg;
+    background-clip: padding-box;
+  }
+   .glass-effect-popover {
+    @apply bg-popover/75 backdrop-blur-xl border border-white/20 shadow-lg;
+    background-clip: padding-box;
   }
 }
 

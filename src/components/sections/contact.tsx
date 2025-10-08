@@ -47,7 +47,7 @@ export function Contact() {
 
   return (
     <section id="contact" className="container py-24 sm:py-32">
-      <Card className="max-w-2xl mx-auto bg-secondary/30">
+      <Card className="max-w-2xl mx-auto">
         <CardHeader>
           <CardTitle className="text-3xl md:text-4xl font-bold text-center">
             Get In <span className="bg-gradient-to-r from-accent to-primary text-transparent bg-clip-text">Touch</span>

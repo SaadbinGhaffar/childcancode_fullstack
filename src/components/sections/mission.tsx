@@ -36,7 +36,7 @@ export function Mission() {
         </div>
         <div className="grid md:grid-cols-3 gap-8">
           {features.map((feature) => (
-            <Card key={feature.title} className="text-center bg-card/80 transform transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
+            <Card key={feature.title} className="text-center transform transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
               <CardHeader>
                 <div className="mx-auto bg-primary/20 p-4 rounded-full w-fit group-hover:animate-bounce-slow">
                     {feature.icon}

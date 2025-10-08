@@ -19,7 +19,7 @@ export function CourseCard({ course, onEnrollClick }: CourseCardProps) {
   const { name, description, duration, price, icon: Icon } = course;
 
   return (
-    <Card className="flex flex-col justify-between transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-primary/30 bg-card/80">
+    <Card className="flex flex-col justify-between transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-primary/30">
       <CardHeader>
         <div className="flex items-start justify-between mb-4">
           <CardTitle className="text-2xl font-bold">{name}</CardTitle>
