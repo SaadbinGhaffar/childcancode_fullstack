@@ -5,9 +5,10 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const navLinks = [
   { href: '/#courses', label: 'Courses' },
+  { href: '/pricing', label: 'Pricing' },
   { href: '/about', label: 'About Us' },
   { href: '/blog', label: 'Blog' },
-  { href: '/#testimonials', label: 'Testimonials' },
+  { href: '/faq', label: 'FAQ' },
   { href: '/#contact', label: 'Contact' },
 ];
 

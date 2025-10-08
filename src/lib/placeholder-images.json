@@ -4,55 +4,67 @@
       "id": "hero-illustration",
       "description": "Fun illustration of children learning to code",
       "imageUrl": "https://picsum.photos/seed/hero/1200/800",
-      "imageHint": "coding children"
+      "imageHint": "cartoon children coding"
     },
     {
       "id": "1",
       "description": "Avatar of student Ali Khan",
       "imageUrl": "https://picsum.photos/seed/1/100/100",
-      "imageHint": "student portrait"
+      "imageHint": "cartoon student"
     },
     {
       "id": "2",
       "description": "Avatar of student Fatima Ahmed",
       "imageUrl": "https://picsum.photos/seed/2/100/100",
-      "imageHint": "student portrait"
+      "imageHint": "cartoon student"
     },
     {
       "id": "3",
       "description": "Avatar of student Saad Hassan",
       "imageUrl": "https://picsum.photos/seed/3/100/100",
-      "imageHint": "student portrait"
+      "imageHint": "cartoon student"
     },
     {
       "id": "4",
       "description": "Avatar of student Aisha Malik",
       "imageUrl": "https://picsum.photos/seed/4/100/100",
-      "imageHint": "student portrait"
+      "imageHint": "cartoon student"
     },
     {
       "id": "about-us-image",
       "description": "A group of diverse children collaborating on a laptop",
       "imageUrl": "https://picsum.photos/seed/about/1000/1000",
-      "imageHint": "children coding"
+      "imageHint": "cartoon children computer"
     },
     {
       "id": "blog-1",
       "description": "A child focused on a laptop screen with code",
       "imageUrl": "https://picsum.photos/seed/blog1/600/400",
-      "imageHint": "child coding"
+      "imageHint": "cartoon child laptop"
     },
     {
       "id": "blog-2",
       "description": "Colorful blocks representing coding logic",
       "imageUrl": "https://picsum.photos/seed/blog2/600/400",
-      "imageHint": "coding blocks"
+      "imageHint": "cartoon coding blocks"
     },
     {
       "id": "blog-3",
       "description": "A split image of block code and javascript code",
       "imageUrl": "https://picsum.photos/seed/blog3/600/400",
-      "imageHint": "code transition"
+      "imageHint": "cartoon code"
+    },
+    {
+      "id": "pricing-hero",
+      "description": "Cartoon illustration of a student holding a piggy bank",
+      "imageUrl": "https://picsum.photos/seed/pricinghero/600/400",
+      "imageHint": "cartoon student money"
+    },
+    {
+      "id": "faq-hero",
+      "description": "Cartoon illustration of a student with a question mark",
+      "imageUrl": "https://picsum.photos/seed/faqhero/600/400",
+      "imageHint": "cartoon student question"
     }
   ]
 }
