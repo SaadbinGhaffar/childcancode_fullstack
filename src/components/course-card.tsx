@@ -1,0 +1,45 @@
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
+import type { Course } from '@/lib/types';
+
+interface CourseCardProps {
+  course: Course;
+  onEnrollClick: (course: Course) => void;
+}
+
+export function CourseCard({ course, onEnrollClick }: CourseCardProps) {
+  const { name, description, duration, price, icon: Icon } = course;
+
+  return (
+    <Card className="flex flex-col justify-between transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl bg-card">
+      <CardHeader>
+        <div className="flex items-start justify-between mb-4">
+          <CardTitle className="text-2xl font-bold">{name}</CardTitle>
+          <div className="bg-primary/20 p-3 rounded-full">
+            <Icon className="w-8 h-8 text-primary" />
+          </div>
+        </div>
+        <CardDescription className="text-base h-24">{description}</CardDescription>
+      </CardHeader>
+      <CardContent>
+        <div className="flex justify-between items-center">
+          <Badge variant="secondary" className="text-sm">{duration}</Badge>
+          <p className="text-2xl font-bold text-primary">${price}</p>
+        </div>
+      </CardContent>
+      <CardFooter>
+        <Button className="w-full" variant="default" size="lg" onClick={() => onEnrollClick(course)}>
+          Enroll Now
+        </Button>
+      </CardFooter>
+    </Card>
+  );
+}

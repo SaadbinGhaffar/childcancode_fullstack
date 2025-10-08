@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-illustration",
+      "description": "Fun illustration of students learning to code",
+      "imageUrl": "https://picsum.photos/seed/hero/1200/800",
+      "imageHint": "coding students"
+    },
+    {
+      "id": "1",
+      "description": "Avatar of student Ali Khan",
+      "imageUrl": "https://picsum.photos/seed/1/100/100",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "2",
+      "description": "Avatar of student Fatima Ahmed",
+      "imageUrl": "https://picsum.photos/seed/2/100/100",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "3",
+      "description": "Avatar of student Saad Hassan",
+      "imageUrl": "https://picsum.photos/seed/3/100/100",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "4",
+      "description": "Avatar of student Aisha Malik",
+      "imageUrl": "https://picsum.photos/seed/4/100/100",
+      "imageHint": "student portrait"
+    }
+  ]
 }
