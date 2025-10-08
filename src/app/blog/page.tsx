@@ -13,7 +13,7 @@ import Link from 'next/link';
 
 export default function BlogPage() {
   return (
-    <div className="bg-background">
+    <div className="bg-background/80">
       <div className="container mx-auto py-16 md:py-24 px-4 md:px-6">
         <div className="text-center mb-16 animate-fade-in">
           <h1 className="text-4xl md:text-5xl font-bold">
@@ -33,7 +33,7 @@ export default function BlogPage() {
             return (
             <Card
               key={post.id}
-              className="flex flex-col justify-between transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl bg-card"
+              className="flex flex-col justify-between transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl bg-card/80"
             >
               <CardHeader>
                 {image && (

@@ -25,9 +25,9 @@ export function Testimonials() {
         {testimonials.map((testimonial) => {
           const image = PlaceHolderImages.find((p) => p.id === testimonial.avatar);
           return (
-            <Card key={testimonial.id} className="bg-card/80 backdrop-blur-sm shadow-md transform transition-all duration-300 hover:scale-105 hover:shadow-xl">
+            <Card key={testimonial.id} className="bg-card/80 shadow-md transform transition-all duration-300 hover:scale-105 hover:shadow-xl">
               <CardContent className="pt-6">
-                <blockquote className="text-lg italic">
+                <blockquote className="text-lg italic text-card-foreground/90">
                   "{testimonial.review}"
                 </blockquote>
               </CardContent>

@@ -21,7 +21,7 @@ const features = [
 
 export function Mission() {
   return (
-    <section id="mission" className="bg-secondary/50 py-24 sm:py-32">
+    <section id="mission" className="bg-secondary/30 py-24 sm:py-32">
       <div className="container animate-fade-in">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold">
@@ -36,7 +36,7 @@ export function Mission() {
         </div>
         <div className="grid md:grid-cols-3 gap-8">
           {features.map((feature) => (
-            <Card key={feature.title} className="text-center bg-card transform transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
+            <Card key={feature.title} className="text-center bg-card/80 transform transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
               <CardHeader>
                 <div className="mx-auto bg-primary/20 p-4 rounded-full w-fit group-hover:animate-bounce-slow">
                     {feature.icon}

@@ -13,7 +13,7 @@ const navLinks = [
 
 export function Header() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-lg supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 max-w-screen-2xl items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Rocket className="h-6 w-6 text-accent" />
@@ -24,7 +24,7 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-foreground/60 transition-colors hover:text-foreground/80"
+              className="text-foreground/80 transition-colors hover:text-foreground"
             >
               {link.label}
             </Link>
@@ -41,7 +41,7 @@ export function Header() {
                 <span className="sr-only">Toggle Menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right">
+            <SheetContent side="right" className="bg-background/90 backdrop-blur-lg">
               <div className="grid gap-4 py-6">
                 <Link href="/" className="flex items-center space-x-2 mb-4">
                   <Rocket className="h-6 w-6 text-accent" />
