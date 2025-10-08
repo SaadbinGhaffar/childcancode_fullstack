@@ -13,7 +13,7 @@ import Image from 'next/image';
 export function Testimonials() {
   return (
     <section id="testimonials" className="container py-24 sm:py-32">
-      <div className="text-center mb-16">
+      <div className="text-center mb-16 animate-fade-in">
         <h2 className="text-3xl md:text-4xl font-bold">
           What Our <span className="bg-gradient-to-r from-accent to-primary text-transparent bg-clip-text">Students</span> Say
         </h2>
@@ -21,11 +21,11 @@ export function Testimonials() {
           Real stories from students who have transformed their careers with us.
         </p>
       </div>
-      <div className="grid md:grid-cols-2 gap-8">
+      <div className="grid md:grid-cols-2 gap-8 animate-fade-in">
         {testimonials.map((testimonial) => {
           const image = PlaceHolderImages.find((p) => p.id === testimonial.avatar);
           return (
-            <Card key={testimonial.id} className="bg-card/80 backdrop-blur-sm shadow-md">
+            <Card key={testimonial.id} className="bg-card/80 backdrop-blur-sm shadow-md transform transition-all duration-300 hover:scale-105 hover:shadow-xl">
               <CardContent className="pt-6">
                 <blockquote className="text-lg italic">
                   "{testimonial.review}"
