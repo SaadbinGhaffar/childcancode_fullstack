@@ -14,3 +14,13 @@ export type Testimonial = {
   review: string;
   avatar: string;
 };
+
+export type BlogPost = {
+  id: string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  author: string;
+  date: string;
+  image: string;
+};

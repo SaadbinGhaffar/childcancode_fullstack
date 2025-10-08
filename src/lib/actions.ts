@@ -14,7 +14,7 @@ const enrollFormSchema = z.object({
   courseName: z.string(),
   amount: z.number(),
   cardNumber: z.string().refine((val) => /^\d{16}$/.test(val), 'Invalid card number.'),
-  expiryDate: z.string().refine((val) => /^(0[1-9]|1[0-2])\/\d{2}$/.test(val), 'Invalid expiry date (MM/YY).'),
+  expiryDate: z.string().refine((val) => /^(0[1-9]|1[0-2])\s*\/\s*\d{2}$/.test(val), 'Invalid expiry date (MM/YY).'),
   cvc: z.string().refine((val) => /^\d{3,4}$/.test(val), 'Invalid CVC.'),
 });
 
@@ -52,7 +52,7 @@ export async function enrollInCourse(prevState: any, formData: FormData) {
       courseName: formData.get('courseName'),
       amount: Number(formData.get('amount')),
       cardNumber: (formData.get('cardNumber') as string).replace(/\s/g, ''),
-      expiryDate: formData.get('expiryDate'),
+      expiryDate: (formData.get('expiryDate') as string).replace(/\s/g, ''),
       cvc: formData.get('cvc'),
     });
     

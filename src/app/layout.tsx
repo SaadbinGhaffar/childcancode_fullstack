@@ -5,9 +5,9 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Code Campus | Learn to Code the Fun Way!',
+  title: 'ChildCanCode | Learn to Code the Fun Way!',
   description:
-    'An educational organization that teaches coding and tech subjects like React, MERN Stack, and Data Engineering to students.',
+    'An educational organization that teaches coding and tech subjects like React, MERN Stack, and Data Engineering to children.',
 };
 
 export default function RootLayout({

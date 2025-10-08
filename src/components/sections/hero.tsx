@@ -12,19 +12,22 @@ export function Hero() {
         <main className="text-5xl md:text-6xl font-bold">
           <h1 className="inline">
             <span className="inline bg-gradient-to-r from-accent to-primary text-transparent bg-clip-text">
-              Learn to Code
+              Unlock Your Child's
             </span>{' '}
-            the Fun Way!
+            Creative Potential
           </h1>
         </main>
 
         <p className="text-xl text-muted-foreground md:w-10/12 mx-auto lg:mx-0">
-          Join Code Campus and kickstart your journey in tech. We offer fun, engaging, and hands-on courses in React, MERN Stack, Data Engineering, and more.
+          At ChildCanCode, we make learning to code a fun-filled adventure. Our engaging courses in React, MERN Stack, and Data Engineering are designed to turn curiosity into creation.
         </p>
 
         <div className="space-y-4 md:space-y-0 md:space-x-4">
           <Button className="w-full md:w-1/3" size="lg" asChild>
-            <Link href="/#courses">View Courses</Link>
+            <Link href="/#courses">Explore Courses</Link>
+          </Button>
+           <Button className="w-full md:w-1/3" size="lg" asChild variant="outline">
+            <Link href="/about">Learn More</Link>
           </Button>
         </div>
       </div>
